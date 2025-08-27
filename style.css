@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+}
+header {
+    background-color: plum;
+    height: 45px;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 45px;
+    padding-left: 45px;
+    padding-right: 45px;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 3px;
+}
+nav a {
+    color: pink;
+    font-size: 700px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+main {
+    background-color: plum;
+    height: 600px;
+}
+nav a:hover{
+    color: black;
+}
+h1 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+.Divpai {
+    display: flex;
+    justify-content: space-between;
+}
+.Divfilho1 {
+    background-color: purple;
+    height: 300px;
+    width: 400px;
+    background-image: url(gettyimages-157308906.webp);
+    background-size: cover;
+}
+.Divfilho2 {
+    background-color: palevioletred;
+    height: 300px;
+    width: 400px;
+    background-image: url(MASP-838x538.jpg);
+    background-size: cover;
+}
+.Divfilho3 {
+    background-color:brown;
+    height: 300px;
+    width: 400px;
+    background-image: url(images.jfif);
+    background-size: cover;
+}
+
+
+footer {
+    background-color: plum;
+    height: 40px;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 3px;
+}
+nav a {
+    color: white;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+}
+nav a:hover{
+    color: black;
+}
